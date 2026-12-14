@@ -87,7 +87,7 @@ The website presents these capabilities as a visual showcase of the services ava
 
 🎨 Website Features
 
-* Modern premium purple design
+* Modern premium  design
 * Fully responsive layout
 * Mobile-friendly navigation
 * Animated scroll effects
@@ -124,9 +124,9 @@ No external frameworks are required.
 
 You can contact JasD through the following channels:
 
-Phone: 0741746315
+Phone: +254741746315
 
-WhatsApp: 0741746315
+WhatsApp: +254741746315
 
 Email: jden1390@gmail.com]
 
